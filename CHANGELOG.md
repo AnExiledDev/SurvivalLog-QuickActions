@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.7
+
+- The WholeHouse description now says what the game suggests from other floors without it: beds, plants and dishes ready to collect.
+- Made for Survival Log 1.1.22650.
+
 ## 0.3.6
 
 - Enabled now applies right away. Turn it off and the row goes back to the game's three suggestions without a restart.

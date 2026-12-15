@@ -8,7 +8,7 @@ Survival Log suggests actions in a small row of chips above your action queue: e
 
 - **Every suggestion**: every action the game suggests shows up, and several of the same kind can show at once (two foods, two ways to cheer up).
 - **One chip per action**: the same action on two objects is one chip. Two music players give one "listen to music" chip, and the same food in the fridge and in your bag gives one chip. The chip uses whichever object the game rates higher.
-- **Every floor of the house**: set `WholeHouse` to `true` and suggestions come from the basement, the ground floor and upstairs, instead of only the floor your character is on. Clicking one walks your character there, the way the game already does for a bed on another floor. Sleep still goes to the best bed in the house. `WholeHouse` is off when you first install the mod.
+- **Every floor of the house**: set `WholeHouse` to `true` and suggestions come from the basement, the ground floor and upstairs. Without it, the game suggests what is on your character's floor, plus beds, plants and dishes ready to collect from the other floors. Clicking one walks your character there. Sleep still goes to the best bed in the house. `WholeHouse` is off when you first install the mod.
 - **Best first**: the row keeps the game's order, with the best suggestion on the left.
 - **Scrolls sideways**: when there are more chips than fit, move the mouse over the row and use the scroll wheel.
 - **Status bars don't block the row**: the empty space beside the status bars in the bottom right no longer takes your clicks, so you can click the chips at the right end of the row. The bars and their buffs still respond as before.
@@ -32,7 +32,7 @@ Works in English and Chinese. The chips show the game's action names in your gam
 
 ## Requirements
 
-- Survival Log 1.1.21671. It was built for this version, and a game update can break it until the mod is updated.
+- Survival Log 1.1.22650. It was built for this version, and a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game, version `6.0.0-be.788`.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.20.0 or newer. Quick Actions does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
