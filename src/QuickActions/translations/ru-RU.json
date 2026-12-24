@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "language": "ru-RU",
+  "name": "Русский",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "QuickActions.about.Name": {
+      "en": "Quick Actions",
+      "zh": "快捷行为",
+      "text": "Quick Actions"
+    },
+    "QuickActions.about.Description": {
+      "en": "Shows every action the game suggests in one row of chips, instead of only three. Scroll the row sideways with the mouse wheel. Each action shows once, with the best one first. Turn on WholeHouse to add suggestions from every floor of the house.",
+      "zh": "在一行里显示游戏推荐的所有行为，不再只有三个，可用滚轮左右滚动。每个行为只显示一次，最好的排在最前。打开 WholeHouse 可以加入房子里所有楼层的推荐。",
+      "text": "Показывает все действия, которые предлагает игра, в одном ряду кнопок, а не только три. Ряд прокручивается вбок колесом мыши. Каждое действие показано один раз, лучшее стоит первым. Включите WholeHouse, чтобы добавить предложения со всех этажей дома."
+    },
+    "QuickActions.config.General.Enabled": {
+      "en": "Show every action the game suggests in one row, one chip per action. Scroll the row sideways with the mouse wheel. Without the mod, the game shows at most three. Set to false to go back to the game's normal row.",
+      "zh": "在一行里显示游戏推荐的所有行为，每个行为一个推荐项，鼠标放在这一行上用滚轮左右滚动。不装本模组时，游戏最多只显示三个。设为 false 则恢复游戏原来的那一行。",
+      "text": "Показывать все действия, которые предлагает игра, в одном ряду, по одной кнопке на действие. Ряд прокручивается вбок колесом мыши. Без мода игра показывает не больше трёх. Поставьте false, чтобы вернуть обычный ряд игры."
+    },
+    "QuickActions.config.General.MaxChips": {
+      "en": "The most chips the row shows, in the game's order, best first. 0 shows them all. A number below 0 counts as 0.",
+      "zh": "这一行最多显示几个推荐项，按游戏的推荐顺序排列，最好的在最前。0 表示全部显示，小于 0 的数按 0 处理。",
+      "text": "Сколько кнопок самое большее показывать в ряду. Порядок как в игре, лучшие первыми. 0 показывает все. Число меньше 0 считается как 0."
+    },
+    "QuickActions.config.General.WholeHouse": {
+      "en": "Set to true to suggest actions from every floor of the house. Clicking one walks your character there. Sleep still goes to the best bed in the house. When it is false, the row suggests what is on your character's floor, plus beds, plants and dishes ready to collect from the other floors.",
+      "zh": "设为 true 则推荐房子里所有楼层的行为。点击后角色会走过去。睡觉仍然去房子里最好的床。设为 false 时推荐角色所在楼层的行为，以及其他楼层的床、植物和可以取出的菜。",
+      "text": "Поставьте true, чтобы видеть предложения со всех этажей дома. По щелчку персонаж сам дойдёт до нужного места. Для сна по-прежнему выбирается лучшая кровать в доме. При false ряд предлагает то, что есть на этаже персонажа, а с других этажей только кровати, растения и готовые блюда."
+    }
+  }
+}

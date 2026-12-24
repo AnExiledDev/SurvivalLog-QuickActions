@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "QuickActions.about.Name": {
+      "en": "Quick Actions",
+      "zh": "快捷行为",
+      "text": "Quick Actions"
+    },
+    "QuickActions.about.Description": {
+      "en": "Shows every action the game suggests in one row of chips, instead of only three. Scroll the row sideways with the mouse wheel. Each action shows once, with the best one first. Turn on WholeHouse to add suggestions from every floor of the house.",
+      "zh": "在一行里显示游戏推荐的所有行为，不再只有三个，可用滚轮左右滚动。每个行为只显示一次，最好的排在最前。打开 WholeHouse 可以加入房子里所有楼层的推荐。",
+      "text": "게임이 추천하는 행동을 세 개만이 아니라 모두 한 줄의 버튼으로 보여 줍니다. 마우스 휠로 줄을 좌우로 스크롤할 수 있습니다. 각 행동은 한 번만 표시되며 가장 좋은 것이 맨 앞에 옵니다. WholeHouse를 켜면 집 안 모든 층의 추천도 추가됩니다."
+    },
+    "QuickActions.config.General.Enabled": {
+      "en": "Show every action the game suggests in one row, one chip per action. Scroll the row sideways with the mouse wheel. Without the mod, the game shows at most three. Set to false to go back to the game's normal row.",
+      "zh": "在一行里显示游戏推荐的所有行为，每个行为一个推荐项，鼠标放在这一行上用滚轮左右滚动。不装本模组时，游戏最多只显示三个。设为 false 则恢复游戏原来的那一行。",
+      "text": "게임이 추천하는 모든 행동을 한 줄에, 행동마다 버튼 하나로 보여 줍니다. 마우스 휠로 줄을 좌우로 스크롤할 수 있습니다. 모드가 없으면 게임은 최대 세 개만 표시합니다. false로 설정하면 게임의 원래 줄로 돌아갑니다."
+    },
+    "QuickActions.config.General.MaxChips": {
+      "en": "The most chips the row shows, in the game's order, best first. 0 shows them all. A number below 0 counts as 0.",
+      "zh": "这一行最多显示几个推荐项，按游戏的推荐顺序排列，最好的在最前。0 表示全部显示，小于 0 的数按 0 处理。",
+      "text": "줄에 표시할 버튼의 최대 개수입니다. 게임의 추천 순서대로 가장 좋은 것부터 표시합니다. 0이면 모두 표시합니다. 0보다 작은 수는 0으로 처리합니다."
+    },
+    "QuickActions.config.General.WholeHouse": {
+      "en": "Set to true to suggest actions from every floor of the house. Clicking one walks your character there. Sleep still goes to the best bed in the house. When it is false, the row suggests what is on your character's floor, plus beds, plants and dishes ready to collect from the other floors.",
+      "zh": "设为 true 则推荐房子里所有楼层的行为。点击后角色会走过去。睡觉仍然去房子里最好的床。设为 false 时推荐角色所在楼层的行为，以及其他楼层的床、植物和可以取出的菜。",
+      "text": "true로 설정하면 집 안 모든 층의 행동을 추천합니다. 버튼을 클릭하면 캐릭터가 그곳으로 걸어갑니다. 잠은 그대로 집에서 가장 좋은 침대에서 잡니다. false이면 캐릭터가 있는 층의 행동과 함께, 다른 층의 침대, 작물, 꺼낼 수 있는 요리를 추천합니다."
+    }
+  }
+}

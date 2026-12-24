@@ -14,7 +14,7 @@ namespace QuickActions;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.quickactions";
-    private const string Version = "0.3.7";
+    private const string Version = "0.3.8";
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
     private const long MaxLogBytes = 1024 * 1024;
 

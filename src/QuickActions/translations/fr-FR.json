@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "QuickActions.about.Name": {
+      "en": "Quick Actions",
+      "zh": "快捷行为",
+      "text": "Quick Actions"
+    },
+    "QuickActions.about.Description": {
+      "en": "Shows every action the game suggests in one row of chips, instead of only three. Scroll the row sideways with the mouse wheel. Each action shows once, with the best one first. Turn on WholeHouse to add suggestions from every floor of the house.",
+      "zh": "在一行里显示游戏推荐的所有行为，不再只有三个，可用滚轮左右滚动。每个行为只显示一次，最好的排在最前。打开 WholeHouse 可以加入房子里所有楼层的推荐。",
+      "text": "Affiche toutes les actions suggérées par le jeu sur une seule rangée de boutons, au lieu de trois seulement. Faites défiler la rangée sur le côté avec la molette de la souris. Chaque action n'apparaît qu'une fois, la meilleure en premier. Activez WholeHouse pour ajouter les suggestions de tous les étages de la maison."
+    },
+    "QuickActions.config.General.Enabled": {
+      "en": "Show every action the game suggests in one row, one chip per action. Scroll the row sideways with the mouse wheel. Without the mod, the game shows at most three. Set to false to go back to the game's normal row.",
+      "zh": "在一行里显示游戏推荐的所有行为，每个行为一个推荐项，鼠标放在这一行上用滚轮左右滚动。不装本模组时，游戏最多只显示三个。设为 false 则恢复游戏原来的那一行。",
+      "text": "Affiche toutes les actions suggérées par le jeu sur une seule rangée, un bouton par action. Faites défiler la rangée sur le côté avec la molette de la souris. Sans le mod, le jeu en affiche trois au maximum. Mettez false pour revenir à la rangée normale du jeu."
+    },
+    "QuickActions.config.General.MaxChips": {
+      "en": "The most chips the row shows, in the game's order, best first. 0 shows them all. A number below 0 counts as 0.",
+      "zh": "这一行最多显示几个推荐项，按游戏的推荐顺序排列，最好的在最前。0 表示全部显示，小于 0 的数按 0 处理。",
+      "text": "Le nombre maximum de boutons dans la rangée, dans l'ordre du jeu, les meilleurs en premier. 0 les affiche tous. Un nombre inférieur à 0 compte comme 0."
+    },
+    "QuickActions.config.General.WholeHouse": {
+      "en": "Set to true to suggest actions from every floor of the house. Clicking one walks your character there. Sleep still goes to the best bed in the house. When it is false, the row suggests what is on your character's floor, plus beds, plants and dishes ready to collect from the other floors.",
+      "zh": "设为 true 则推荐房子里所有楼层的行为。点击后角色会走过去。睡觉仍然去房子里最好的床。设为 false 时推荐角色所在楼层的行为，以及其他楼层的床、植物和可以取出的菜。",
+      "text": "Mettez true pour suggérer des actions de tous les étages de la maison. Un clic sur l'une d'elles y envoie votre personnage à pied. Pour dormir, il va toujours au meilleur lit de la maison. Avec false, la rangée suggère ce qui se trouve à l'étage de votre personnage, plus les lits, les plantes et les plats à récupérer aux autres étages."
+    }
+  }
+}
