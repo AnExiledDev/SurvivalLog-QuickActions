@@ -5,8 +5,8 @@ Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
 [img]https://sldb.core-directive.com/media/steam/save/1-save-safe.png?v=2[/img]
-[img]https://sldb.core-directive.com/media/steam/languages-6.png?v=1[/img]
-[url=https://sldb.core-directive.com/mods/quick-actions/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 설치 가이드 / 日本語の導入ガイド / Как установить (на русском) / Guide d'installation en français[/url]
+[img]https://sldb.core-directive.com/media/steam/languages-7.png?v=1[/img]
+[url=https://sldb.core-directive.com/mods/quick-actions/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 설치 가이드 / 日本語の導入ガイド / Как установить (на русском) / Guide d'installation en français / Guía de instalación en español[/url]
 
 [h2]Before you subscribe[/h2]
 [list]
@@ -27,7 +27,7 @@ Survival Log suggests actions in a small row of chips above your action queue, b
 [*][b]Best first:[/b] The row keeps the game's order, with the best on the left.[/*]
 [*][b]Scrolls sideways:[/b] Point at the row and use the scroll wheel when there are more chips than fit.[/*]
 [*][b]Limit the chips:[/b] Set MaxChips to show at most that many.[/*]
-[*][b]Settings in six languages[/b] on Mod Manager's Mods screen: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
+[*][b]Settings in seven languages[/b] on Mod Manager's Mods screen: English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 No new keys or buttons. Quick Actions adds nothing to your save and doesn't edit game files. You can remove it any time.
@@ -62,7 +62,7 @@ Survival Log 会在行动队列上方用一小行推荐项提示你可以做的�
 [*][b]最好的在最前：[/b]保持游戏的推荐顺序，最好的在最左边。[/*]
 [*][b]左右滚动：[/b]推荐项放不下时，把鼠标放在这一行上用滚轮滚动。[/*]
 [*][b]限制数量：[/b]设置 MaxChips 后最多只显示这么多个推荐项。[/*]
-[*][b]设置有六种语言，[/b]在 Mod Manager 的「模组」界面显示：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
+[*][b]设置有七种语言，[/b]在 Mod Manager 的「模组」界面显示：英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本（西班牙文需要 0.53.1）。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
 [/list]
 
 没有新增按键或按钮。Quick Actions 不会往存档里添加任何内容，也不会修改游戏文件，随时可以移除。

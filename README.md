@@ -28,7 +28,7 @@ Quick Actions adds no data to your save and does not edit game files. You can re
 - The scroll wheel over the row scrolls the row. Over the rest of the screen it zooms the camera as usual.
 - The row stops growing at about a third of the screen width (less on small screens) so it stays clear of the panels in the middle of the bottom edge.
 
-Works in English and Chinese. The chips show the game's action names in your game language, the mod adds no words of its own on screen, and every config setting is explained in English and Simplified Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
+Works in English and Chinese. The chips show the game's action names in your game language, the mod adds no words of its own on screen, and every config setting is explained in English and Simplified Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Requirements
 
